@@ -44,7 +44,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 import os
-image_path = "coin.jpg" 
+image_path = "COIN.jpg" 
 # Load image
 image = cv2.imread(image_path)
 if image is None:
@@ -113,8 +113,10 @@ plt.show()
 
 # Output:
 
-<img width="950" height="500" alt="download" src="https://github.com/user-attachments/assets/8c9bd273-12cc-41b8-b495-62d68f760adf" />
-<img width="960" height="225" alt="image" src="https://github.com/user-attachments/assets/144500df-0676-45e6-a8e2-d5c873ee66a6" />
+<img width="1012" height="457" alt="image" src="https://github.com/user-attachments/assets/00cf2a0a-a7dd-4d42-bf54-783aeecae36c" />
+
+<img width="1097" height="255" alt="image" src="https://github.com/user-attachments/assets/562c1bc2-c8c0-4199-bb27-ddf7e3fb12e4" />
+
 
 # Result:
 
